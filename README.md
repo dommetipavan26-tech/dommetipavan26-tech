@@ -1,282 +1,98 @@
 <div align="center">
 
-<!---->
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+dommetipavan26-tech+%F0%9F%91%8B" width="100%" alt="Animated introduction with four rotating messages" />
-
-<br/>
-
-<a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://github.com/dommetipavan26-tech"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
-<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=dommetipavan26-tech&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" alt="Profile views" />
-
-</div>
-
----
-
-## 01. whoami
-
-```typescript
-const Dommeti Pavan Sesha Kumar = {
-  github: "@dommetipavan26-tech",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
-  interests: [
-    "Consumer Technology",
-    "AI & Creative Technology",
-    "3D Wearable Fashion",
-    "Onchain Products",
-    "Neurotechnology"
-  ],
-  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
-  philosophy: "Make useful things, then make them fun and fundable."
-};
-```
-
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
-
-> nobody owns a fox.
-
----
-
-## 02. tech & tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,bash,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/TypeScript-07050C?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-A66CCD?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Move-C59BFF?style=flat-square&logoColor=07050C" alt="Move" />
-<img src="https://img.shields.io/badge/HTML-07050C?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-A66CCD?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/Shell-C59BFF?style=flat-square&logo=gnubash&logoColor=07050C" alt="Shell" />
-<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-
-<br/><br/>
-
-<em>✏️ The tools you reach for, in a sentence.</em>
-
-</div>
-
----
-
-## 03. things i've built
-
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### claude-cursor-tips-for-creatives
-
-<em>✏️ Say this in your own words.</em>
-
-No terminal required.
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/dommetipavan26-tech?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
+<td width="68%" valign="middle">
+<p><sub>SYSTEMS · FULL-STACK · AI RELIABILITY · @dommetipavan26-tech</sub></p>
+<h1>Dommeti Pavan Sesha Kumar</h1>
+<h3>Building verifiable software for real-world systems</h3>
+<p>Focused on invariant-driven backends, counterfactual AI auditing, real-time coordination, and zero-bloat web tools.</p>
+<p><a href="mailto:dommetipavan26@gmail.com">Email</a> · <a href="https://github.com/dommetipavan26-tech?tab=repositories">Repositories</a> · <a href="https://github.com/dommetipavan26-tech/chaoshire">Pinned: ChaosHire</a></p>
 </td>
-<td width="50%" valign="top">
-
-### token-slayer
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/dommetipavan26-tech?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### qonnek
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/dommetipavan26-tech?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### STTH-buildathon
-
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
-
-<a href="https://github.com/dommetipavan26-tech?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
+<td width="32%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/235007868?v=4" width="140" alt="Dommeti Pavan Sesha Kumar GitHub avatar" />
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
-
-<br/>
-
-**willow**
-
-<em>✏️ What you built and why it matters.</em>
-
-[Explore repository](https://github.com/dommetipavan26-tech?tab=repositories)
-
-**Wal-site**
-
-<em>✏️ What you built and why it matters.</em>
-
-[Explore repository](https://github.com/dommetipavan26-tech?tab=repositories)
-
-</details>
-
----
-
-## 04. currently building
-
-<div align="center">
-
-### YAPPA
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
-
-<br/><br/>
-
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
-</a>
-
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## 05. github activity
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Boundaries</h3><p>Postgres <code>SECURITY DEFINER</code> RPCs, <code>FOR UPDATE</code> locks, atomic triggers, and typed refusals.</p></td>
+<td width="33%" valign="top"><h3>Verification</h3><p>100-population CI fairness gates, WCAG contrast math, SSR checks, and unit/browser suites.</p></td>
+<td width="33%" valign="top"><h3>Discipline</h3><p>8 ADRs, PII-redacted telemetry, zero-dependency cores, and single-source-of-truth build facts.</p></td>
+</tr>
+</table>
 
-<div align="center">
+<h2>Proof at a glance</h2>
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dommetipavan26-tech"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=dommetipavan26-tech&theme=github-dark&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stats?username=dommetipavan26-tech&theme=github-dark&mode=dark" width="49%" alt="Mewtu GitHub statistics" />
-</picture></a>
-
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=dommetipavan26-tech&theme=github-dark&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stack?username=dommetipavan26-tech&theme=github-dark&mode=dark" width="49%" alt="Most used languages" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=dommetipavan26-tech&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235007868%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=dommetipavan26-tech&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235007868%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Dommeti Pavan Sesha Kumar GitHub proof metrics" />
 </picture>
+</p>
 
-<br/><br/>
+<h2>Selected work</h2>
 
-<h3>MEWTU CONTRIBUTION TRAIL</h3>
-
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=dommetipavan26-tech&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=dommetipavan26-tech&theme=github-dark&mode=dark" />
-  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=dommetipavan26-tech&theme=github-dark&mode=dark" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=dommetipavan26-tech&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235007868%3Fv%3D4&repos=dommetipavan26-tech%2Fchaoshire&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=dommetipavan26-tech&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235007868%3Fv%3D4&repos=dommetipavan26-tech%2Fchaoshire&v=recruiter-projects-1&mode=dark" width="100%" alt="Dommeti Pavan Sesha Kumar pinned repository ChaosHire" />
 </picture>
+</p>
 
-<br/><br/>
+| Repository | Focus | Stack |
+|---|---|---|
+| [chaoshire](https://github.com/dommetipavan26-tech/chaoshire) *(Pinned)* | Hiring-model fairness & counterfactual chaos testing | Python, FastAPI, scikit-learn, SQLite/Postgres |
+| [Planner](https://github.com/dommetipavan26-tech/Planner) | Pooled festival-corridor seat allotment desk | TypeScript, React 19, Tailwind v4, Supabase |
+| [experiment](https://github.com/dommetipavan26-tech/experiment) | Real-time civic incident & ops console | TypeScript, React 19, Supabase Realtime, Linear API |
+| [DSA](https://github.com/dommetipavan26-tech/DSA) | Interactive 29-topic DSA workbench | TypeScript, React 19, Tailwind v4, Vite 8 |
+| [Time_Table_planner](https://github.com/dommetipavan26-tech/Time_Table_planner) | Zero-dependency VIT-AP FFCS scheduler | Vanilla JavaScript, HTML, CSS |
+| [manhole-mitra-command-center](https://github.com/dommetipavan26-tech/manhole-mitra-command-center) | ESP32 manhole safety telemetry bridge | Node.js, SSE, Blynk Cloud, Vanilla JS |
 
+- **[ChaosHire](https://github.com/dommetipavan26-tech/chaoshire):** 6 counterfactual and stress suites (gender, community, intersectional, prestige injection, career-gap, ageing), SHA-256 tamper-evident evidence bundles, hashed per-audit tokens, `build_info.py` single source of truth, and a 100-population CI fairness gate across 42 test modules (528-test CI baseline).
+- **[UtsavAir (`Planner`)](https://github.com/dommetipavan26-tech/Planner):** Eliminates anonymous table writes via `SECURITY DEFINER` RPCs (`FOR UPDATE` row locks, `UT401`/`UT429` refusals-as-data), trims the Supabase client to PostgREST + Realtime, prerenders 12 routes with PII-redacted telemetry, and gates CI with 8 ADRs, 107 SSR checks, automated WCAG 4.5:1 / 3:1 contrast math, and Playwright + `axe-core`.
+- **[Relay (`experiment`)](https://github.com/dommetipavan26-tech/experiment):** Connects GitHub, HMAC-SHA1/SHA256 Vercel webhooks (`ingest-event`), Supabase `postgres_changes` + live presence, and one-click Linear GraphQL escalation (`escalate-linear`), hardened by a 60/min intake trigger, atomic `relay_confirm_signal` RPC, `BroadcastChannel` demo fallback, and 7 Vitest test files.
+- **[DSA Studio (`DSA`)](https://github.com/dommetipavan26-tech/DSA):** Client-side workbench for 29 topics across 6 syllabus modules with custom expression/tree/graph parsers, declarative SVG visualizers, immutable step-timeline playback, single-file offline HTML bundling, and 22 `node:test` invariant specs.
+- **[Winter Planner (`Time_Table_planner`)](https://github.com/dommetipavan26-tech/Time_Table_planner):** Pure `planner-core.js` conflict & backup engine covering 26 courses, 100 credits, 906 sections, and 2,396 weekly sessions with zero runtime dependencies, strict `vercel.json` CSP, catalogue/link validators, 9 `node:test` specs, cross-browser Playwright, and CodeQL.
+- **[Manhole-Mitra Command Center](https://github.com/dommetipavan26-tech/manhole-mitra-command-center):** Zero-dependency Node.js + SSE bridge for ESP32 cover-tamper and water sensors via Blynk Cloud with `crypto.timingSafeEqual` auth, `V8`/`V9` raw integer bridge pins, 15s device-push priority, and asymmetric 3-sample flood-risk hysteresis.
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=dommetipavan26-tech&theme=default&hide_border=true&background=FFF8EF&ring=743C91&fire=A66CCD&currStreakLabel=743C91&sideLabels=3D0F3F&dates=743C91" />
-  <img src="https://streak-stats.demolab.com?user=dommetipavan26-tech&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=dommetipavan26-tech&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235007868%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=dommetipavan26-tech&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235007868%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Dommeti Pavan Sesha Kumar technology stack" />
 </picture>
+</p>
 
-</div>
+| Layer | Technologies Observed Across Repositories |
+|---|---|
+| **Languages** | TypeScript, Python, JavaScript, SQL (PostgreSQL / PLpgSQL) |
+| **UI & Prerendering** | React 19, Tailwind CSS v4, Declarative SVG, Vite, Static HTML Prerendering, WCAG Token Auditing |
+| **Backend & Realtime** | FastAPI, Node.js (`http`, `crypto`, SSE), Supabase (Postgres, RLS, `SECURITY DEFINER` RPCs, Realtime, Deno Edge Functions), SQLite, Blynk Cloud |
+| **Verification & Delivery** | `scikit-learn`, `pytest`, `Vitest`, `Playwright`, `axe-core`, `node:test`, `mypy`, `ruff`, `oxlint`, GitHub Actions, Docker, Vercel, Render |
 
----
+<h2>Consistency signal</h2>
 
-## 06. beyond github
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=dommetipavan26-tech&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235007868%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=dommetipavan26-tech&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235007868%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Dommeti Pavan Sesha Kumar contribution activity" />
+</picture>
+</p>
 
-<em>✏️ Say this in your own words.</em>
+<hr />
 
-<em>✏️ Say this in your own words.</em>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle"><h3>Let's talk about the next build</h3><p>Open to systems, full-stack, and AI reliability engineering.</p></td>
+<td width="36%" valign="middle" align="right"><a href="mailto:dommetipavan26@gmail.com">Email</a> · <a href="https://github.com/dommetipavan26-tech">GitHub</a></td>
+</tr>
+</table>
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<div align="center">
-
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/YAPPA-07050C?style=for-the-badge" />
-</a>
-<a href="https://junohauz.xyz">
-<img src="https://img.shields.io/badge/JUNOHAUZ-A66CCD?style=for-the-badge" />
-</a>
-<a href="https://luma.com/user/mews">
-<img src="https://img.shields.io/badge/EVENTS-C59BFF?style=for-the-badge" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## 07. let's make something useful
-
-<em>✏️ Say this in your own words.</em>
-<em>✏️ Say this in your own words.</em>
-
-<br/>
-
-<!---->
-
-<br/>
-
-<a href="https://github.com/dommetipavan26-tech">GitHub</a> · <a href="https://x.com/your-handle">X</a>
-
-<br/><br/>
-
-<em>✏️ Say this in your own words.</em>
-
-<sub><em>✏️ Say this in your own words.</em> <!----> </sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
-
-</div>
-
-<p align="center"><sub>Dommeti Pavan Sesha Kumar · <a href="https://www.gitskins.com/readme-generator?template=community-not-your-average-readme-40hi">Not Your Average README</a> template by <a href="https://www.gitskins.com/creators/baddiecodes">@baddiecodes</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dommetipavan26-tech">GitSkins</a></sub></p>
+<p align="center"><sub>Dommeti Pavan Sesha Kumar · customized from GitSkins <a href="https://www.gitskins.com/readme-builder?username=dommetipavan26-tech&template=recruiter">Recruiter-ready</a></sub></p>
